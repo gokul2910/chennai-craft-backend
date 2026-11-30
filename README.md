@@ -2,7 +2,7 @@
 
 REST API for a Chennai-only marketplace where local makers sell handmade products. Customers can browse and order, sellers manage their own shop's products and orders, and an admin approves sellers.
 
-**Status:** backend is complete and unit-tested. React frontend and deployment are planned.
+**Status:** backend is complete and unit-tested. The React frontend is in [chennai-craft-frontend](https://github.com/gokul2910/chennai-craft-frontend). Deployment is planned.
 
 ## Features
 
@@ -153,7 +153,7 @@ src/main/java/chennai_craft_backend
 - [x] Unit and integration tests
 - [ ] Pagination for product list
 - [ ] Customer-side order cancel
-- [ ] React frontend
+- [x] React frontend
 - [ ] Deployment
 
 ## Author
